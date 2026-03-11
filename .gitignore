@@ -1,0 +1,11 @@
+.DS_Store
+
+# Secrets
+private/.env
+private/config.php
+
+# Runtime files
+log/
+private/logs/
+private/queue/
+*.log
